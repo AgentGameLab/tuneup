@@ -60,6 +60,7 @@ tuneup/
     ├── domain-expert-lens.md         # domain expert equipping manual + safety-boundary templates
     ├── theory-anchors.md             # theory-name dictionary, jargon translation table, misuse blacklist
     ├── artifact-tasks.md             # seven-item checklist for tasks whose deliverable must run or be seen
+    ├── perf-optimization.md          # first-principles 100x performance optimization manual (invariants, limits, evidence-first)
     └── work-orders.md                # splitting a large task into work orders, dispatching and verifying them
 ```
 
