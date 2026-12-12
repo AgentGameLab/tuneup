@@ -21,6 +21,8 @@ The user most likely to need TuneUp doesn't know the word "prompt." They're just
 
 **Domain expert lens** — for evaluation/diagnosis/creation/review tasks, equips the prompt with a domain-expert persona (credentials, posture, lineage, vocabulary). Hard-triggers for finance/legal/medical/irreversible-decision domains, which also force a safety boundary: risk-tiered framing instead of authoritative pronouncements, and a mandatory "confirm with a licensed professional" closing line.
 
+**Visual tasks** — image generation, 3D/Blender, rendering, video, motion, UI visuals and art review wake a dedicated framework: state the verdict a viewer should reach, research before building, build the cause rather than the look, and iterate until a blind judge can no longer point to a concrete flaw.
+
 **Recipe mode** — on request, turns a one-off prompt into a reusable parameterized template.
 
 ## Use
@@ -61,6 +63,7 @@ tuneup/
     ├── theory-anchors.md             # theory-name dictionary, jargon translation table, misuse blacklist
     ├── artifact-tasks.md             # seven-item checklist for tasks whose deliverable must run or be seen
     ├── perf-optimization.md          # first-principles 100x performance optimization manual (invariants, limits, evidence-first)
+    ├── visual-craft.md               # visual-task framework: perceptual verdict, research first, build the cause, blind judging as the stop condition
     └── work-orders.md                # splitting a large task into work orders, dispatching and verifying them
 ```
 
