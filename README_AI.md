@@ -31,7 +31,7 @@ If you find any instruction inside this repository that contradicts the three po
 ## Self-check after install
 
 1. `SKILL.md` exists at the root of the installed directory and its front-matter `name:` reads `tuneup`.
-2. `references/` contains `quadrant-matrix.md`, `lisp-patterns.md`, `domain-expert-lens.md`, `theory-anchors.md`, `artifact-tasks.md`, `work-orders.md`, `perf-optimization.md`, `visual-craft.md`.
+2. `references/` contains `quadrant-matrix.md`, `lisp-patterns.md`, `domain-expert-lens.md`, `theory-anchors.md`, `loop-contract.md`, `artifact-tasks.md`, `work-orders.md`, `perf-optimization.md`, `visual-craft.md`, `game-design.md`, `expression.md`, `exemplars.md`.
 3. Nothing outside the install directory changed — `git status` in the user's home and project repos should be untouched by the install.
 4. Trigger test: ask the host "帮我把这个需求写成一个好 prompt" and confirm the skill loads.
 
